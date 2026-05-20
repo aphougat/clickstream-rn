@@ -1,0 +1,28 @@
+{
+  "name": "@surveyanalytica/clickstream-rn",
+  "version": "1.0.0",
+  "description": "SurveyAnalytica Clickstream SDK for React Native",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "peerDependencies": {
+    "@react-native-async-storage/async-storage": ">=1.18.0",
+    "react": ">=18.0.0",
+    "react-native": ">=0.71.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "keywords": [
+    "surveyanalytica",
+    "clickstream",
+    "analytics",
+    "react-native",
+    "events",
+    "behavioral-analytics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/surveyanalytica/clickstream-rn.git"
+  }
+}
